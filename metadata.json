@@ -1,0 +1,6 @@
+{
+  "name": "YuvaShakti",
+  "description": "A civic voice platform for Indian Gen Z to speak up, sign petitions, track protest timelines, and drive institutional accountability in India's education system.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
